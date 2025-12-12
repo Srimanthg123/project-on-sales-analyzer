@@ -1,0 +1,2 @@
+Total valid transactions: 4
+Total sales amount: 1951.17

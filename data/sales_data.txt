@@ -1,0 +1,4 @@
+CarsA, 10, 1000.00
+bikesB, 3, 250.00
+BusesC, 5, 500.50
+TractorsD, 11, 200.67

@@ -1,0 +1,2 @@
+class SalesDataError(Exception):
+    pass

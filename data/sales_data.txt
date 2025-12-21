@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ProductA,15, 1200.50
 ProductB,10, 800.00
 ProductC,five, 1000.00
@@ -5,3 +6,9 @@ ProductD,20, 1500.25
 ProductE,0, 600.00
 ProductF,12, -300.00
 ProductG,8, 950.75
+=======
+CarsA, 10, 1000.00
+bikesB, 3, 250.00
+BusesC, 5, 500.50
+TractorsD, 11, 200.67
+>>>>>>> eddae6809901d9be5b5f8c0590ecc18f7ec3d702

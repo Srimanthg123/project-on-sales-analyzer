@@ -1,0 +1,13 @@
+2025-12-12 19:14:57,552 - INFO - sales_analyzer - Started Sales Data Analyzer
+2025-12-12 19:14:57,554 - DEBUG - sales_analyzer - Valid record 1: {'product': 'ProductA', 'quantity': 10, 'amount': 1000.0}
+2025-12-12 19:14:57,554 - DEBUG - sales_analyzer - Valid record 2: {'product': 'ProductB', 'quantity': 3, 'amount': 250.0}
+2025-12-12 19:14:57,554 - DEBUG - sales_analyzer - Valid record 3: {'product': 'ProductC', 'quantity': 5, 'amount': 500.5}
+2025-12-12 19:14:57,555 - INFO - sales_analyzer - Sales analysis completed. Summary written.
+2025-12-12 19:14:57,556 - INFO - sales_analyzer - Summary: transactions=3, total_amount=1750.50
+2025-12-12 19:20:47,019 - INFO - sales_analyzer - Started Sales Data Analyzer
+2025-12-12 19:20:47,026 - DEBUG - sales_analyzer - Valid record 1: {'product': 'CarsA', 'quantity': 10, 'amount': 1000.0}
+2025-12-12 19:20:47,026 - DEBUG - sales_analyzer - Valid record 2: {'product': 'bikesB', 'quantity': 3, 'amount': 250.0}
+2025-12-12 19:20:47,026 - DEBUG - sales_analyzer - Valid record 3: {'product': 'BusesC', 'quantity': 5, 'amount': 500.5}
+2025-12-12 19:20:47,026 - DEBUG - sales_analyzer - Valid record 4: {'product': 'TractorsD', 'quantity': 11, 'amount': 200.67}
+2025-12-12 19:20:47,027 - INFO - sales_analyzer - Sales analysis completed. Summary written.
+2025-12-12 19:20:47,029 - INFO - sales_analyzer - Summary: transactions=4, total_amount=1951.17

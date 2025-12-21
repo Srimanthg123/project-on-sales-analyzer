@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Practice Exercise: Sales Analyzer App
 
 ### Problem Statement
@@ -53,3 +54,5 @@ Logging helps monitor the application flow and simplifies debugging in long-runn
 - Test your code thoroughly to ensure it meets the requirements.
 
 
+=======
+>>>>>>> eddae6809901d9be5b5f8c0590ecc18f7ec3d702

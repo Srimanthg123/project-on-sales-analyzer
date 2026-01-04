@@ -11,3 +11,20 @@
 2025-12-12 19:20:47,026 - DEBUG - sales_analyzer - Valid record 4: {'product': 'TractorsD', 'quantity': 11, 'amount': 200.67}
 2025-12-12 19:20:47,027 - INFO - sales_analyzer - Sales analysis completed. Summary written.
 2025-12-12 19:20:47,029 - INFO - sales_analyzer - Summary: transactions=4, total_amount=1951.17
+2026-01-04 22:53:25,103 - INFO - sales_analyzer - Started Sales Data Analyzer
+2026-01-04 22:53:25,125 - WARNING - sales_analyzer - Invalid record at line 1: <<<<<<< HEAD | reason: Record does not have 3 fields.
+2026-01-04 22:53:25,126 - DEBUG - sales_analyzer - Valid record 2: {'product': 'ProductA', 'quantity': 15, 'amount': 1200.5}
+2026-01-04 22:53:25,126 - DEBUG - sales_analyzer - Valid record 3: {'product': 'ProductB', 'quantity': 10, 'amount': 800.0}
+2026-01-04 22:53:25,126 - WARNING - sales_analyzer - Invalid record at line 4: ProductC,five, 1000.00 | reason: Quantity or amount not numeric.
+2026-01-04 22:53:25,126 - DEBUG - sales_analyzer - Valid record 5: {'product': 'ProductD', 'quantity': 20, 'amount': 1500.25}
+2026-01-04 22:53:25,126 - WARNING - sales_analyzer - Invalid record at line 6: ProductE,0, 600.00 | reason: Quantity and amount must be > 0.
+2026-01-04 22:53:25,126 - WARNING - sales_analyzer - Invalid record at line 7: ProductF,12, -300.00 | reason: Quantity and amount must be > 0.
+2026-01-04 22:53:25,126 - DEBUG - sales_analyzer - Valid record 8: {'product': 'ProductG', 'quantity': 8, 'amount': 950.75}
+2026-01-04 22:53:25,126 - WARNING - sales_analyzer - Invalid record at line 9: ======= | reason: Record does not have 3 fields.
+2026-01-04 22:53:25,127 - DEBUG - sales_analyzer - Valid record 10: {'product': 'CarsA', 'quantity': 10, 'amount': 1000.0}
+2026-01-04 22:53:25,127 - DEBUG - sales_analyzer - Valid record 11: {'product': 'bikesB', 'quantity': 3, 'amount': 250.0}
+2026-01-04 22:53:25,127 - DEBUG - sales_analyzer - Valid record 12: {'product': 'BusesC', 'quantity': 5, 'amount': 500.5}
+2026-01-04 22:53:25,127 - DEBUG - sales_analyzer - Valid record 13: {'product': 'TractorsD', 'quantity': 11, 'amount': 200.67}
+2026-01-04 22:53:25,127 - WARNING - sales_analyzer - Invalid record at line 14: >>>>>>> eddae6809901d9be5b5f8c0590ecc18f7ec3d702 | reason: Record does not have 3 fields.
+2026-01-04 22:53:25,127 - INFO - sales_analyzer - Sales analysis completed. Summary written.
+2026-01-04 22:53:25,127 - INFO - sales_analyzer - Summary: transactions=8, total_amount=6402.67
